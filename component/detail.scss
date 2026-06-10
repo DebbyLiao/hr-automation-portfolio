@@ -1,0 +1,120 @@
+@use "../styles/variable" as *;
+
+.list_page {
+  background: linear-gradient(180deg, rgba(0, 101, 164, 0.12) 0%, rgba(0, 101, 164, 0) 100%) no-repeat;
+  background-size: 100% 400px;
+  padding-bottom: 4rem;
+  min-height: 90vh;
+  padding-top: 6rem;
+}
+
+.detail_page {
+  background: linear-gradient(180deg, rgba(0, 101, 164, 0.12) 0%, rgba(0, 101, 164, 0) 100%) no-repeat;
+  background-size: 100% 400px;
+  padding-bottom: 4rem;
+  min-height: 90vh;
+  padding-top: 6rem;
+
+  .detail_container {
+    width: min(1100px, 92%);
+    margin: 1.5rem auto 0;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 2rem;
+  }
+
+  .detail_aside {
+    padding: 1.25rem;
+    background: #ffffffd8;
+    border-radius: 1.2rem;
+    box-shadow: 0 10px 24px rgba(248, 124, 0, 0.08);
+  }
+
+  .detail_article {
+    padding: 1.25rem 1.25rem 2rem;
+
+    .figure_title {
+      color: $altText;
+      font-size: 0.9rem;
+      margin-top: 0.4rem;
+      margin-bottom: 1rem;
+
+      &::before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        background: $primary;
+        border-radius: 50%;
+        margin-right: 0.5rem;
+      }
+    }
+
+    img {
+      width: 100%;
+      display: block;
+      border-radius: 1rem;
+    }
+
+    .title {
+      font-weight: 700;
+      color: $mainText;
+      line-height: 1.4;
+      margin-bottom: 0.75rem;
+      font-size: 2rem;
+    }
+    .meta {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .date {
+      font-size: 1rem;
+      color: $altText;
+      margin-bottom: 0;
+    }
+
+    .para {
+      color: $body-text;
+      line-height: 1.9;
+      margin-bottom: 1rem;
+    }
+
+    .figure {
+      margin: 1.25rem 0 0;
+      img {
+        width: 100%;
+        display: block;
+        border-radius: 1rem;
+      }
+      figcaption {
+        color: $altText;
+        margin-top: 0.4rem;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba($accent, 0.12);
+  color: $primary;
+  border: 1px solid rgba($accent, 0.35);
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+}
+.tag {
+  background: #eef2ff;
+  border-color: #d9e0ff;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  background: $primary;
+  border-radius: 2px;
+}

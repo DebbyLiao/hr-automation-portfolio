@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F0F6FA"/>
+  <circle cx="200" cy="160" r="72" fill="#0065A4" opacity="0.15"/>
+  <circle cx="200" cy="150" r="56" fill="#0065A4"/>
+  <ellipse cx="200" cy="310" rx="100" ry="80" fill="#0065A4" opacity="0.2"/>
+  <text x="200" y="165" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">DL</text>
+</svg>

@@ -1,0 +1,15 @@
+@use "./variable" as *;
+@use "../component/home" as home;
+@use "../component/detail" as detail;
+@use "../styles/component/navbar.scss" as navbar;
+@use "../styles/component/footer.scss" as footer;
+html,
+// body {
+//   background-color: $background;
+//   color: $foreground;
+// }
+
+a {
+  color: $primary;
+  text-decoration: none;
+}

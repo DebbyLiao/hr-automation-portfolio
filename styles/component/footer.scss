@@ -1,0 +1,17 @@
+@use "../variable.scss" as *;
+
+.footer {
+  background: #0a2540;
+  color: #fff;
+  padding: 2rem 0;
+
+  .footer__inner {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
+

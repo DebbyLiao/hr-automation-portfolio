@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" fill="none" role="img" aria-label="Taiwan Mobile">
+  <g transform="translate(8,8)">
+    <polygon points="16,0 28,8 28,24 16,32 4,24 4,8" fill="#FF6600"/>
+    <polygon points="16,6 22,10 22,22 16,26 10,22 10,10" fill="#fff" opacity="0.35"/>
+  </g>
+  <text x="48" y="20" fill="#FF6600" font-family="Arial, sans-serif" font-size="12" font-weight="700">Taiwan Mobile</text>
+  <text x="48" y="36" fill="#53565A" font-family="Arial, sans-serif" font-size="10">ðc'å'</text>
+</svg>

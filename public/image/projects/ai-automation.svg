@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0A2540"/>
+  <rect x="60" y="60" width="680" height="330" rx="16" fill="#0065A4" opacity="0.2" stroke="#0065A4" stroke-width="2"/>
+  <text x="400" y="200" text-anchor="middle" fill="#7AB800" font-family="Arial,sans-serif" font-size="28" font-weight="700">AI Automation</text>
+  <text x="400" y="250" text-anchor="middle" fill="#E5E7EB" font-family="Arial,sans-serif" font-size="18">Vibe Coding · Workflow Optimization</text>
+</svg>

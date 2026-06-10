@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F0F6FA"/>
+  <rect x="60" y="60" width="680" height="330" rx="16" fill="#0065A4" opacity="0.08" stroke="#0065A4" stroke-width="2"/>
+  <rect x="120" y="280" width="80" height="60" rx="6" fill="#0065A4" opacity="0.2"/>
+  <rect x="240" y="230" width="80" height="110" rx="6" fill="#0065A4" opacity="0.35"/>
+  <rect x="360" y="180" width="80" height="160" rx="6" fill="#0065A4" opacity="0.5"/>
+  <rect x="480" y="130" width="80" height="210" rx="6" fill="#7AB800" opacity="0.7"/>
+  <path d="M160 280 L280 230 L400 180 L520 130" stroke="#0065A4" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="400" y="110" text-anchor="middle" fill="#0065A4" font-family="Arial,sans-serif" font-size="26" font-weight="700">Leadership Pipeline</text>
+  <text x="400" y="145" text-anchor="middle" fill="#53565A" font-family="Arial,sans-serif" font-size="16">Succession Planning · IDP · Talent Development</text>
+</svg>

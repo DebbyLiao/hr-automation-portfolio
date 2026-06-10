@@ -1,0 +1,784 @@
+@use "../styles/variable" as *;
+
+.page_title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  font-family: $main-font;
+
+  .marker {
+    width: 16px;
+    height: 16px;
+    background: $primary;
+    border-radius: 4px;
+    flex: 0 0 16px;
+  }
+
+  .title {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.25rem;
+    color: $mainText;
+    text-transform: uppercase;
+
+    &.white {
+      color: #fff;
+    }
+  }
+}
+
+.hero_section {
+  padding-block: 6rem 4rem;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(0, 101, 164, 0.06) 40%,
+    rgba(0, 101, 164, 0.14) 100%
+  );
+  position: relative;
+
+  .hero_body {
+    margin-top: 1rem;
+  }
+
+  .avatar_box {
+    width: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 1.25rem;
+    background: #fff;
+    border: 1px solid $exLightBorder;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .title_block {
+    p {
+      font-size: 3rem;
+      font-family: $main-font;
+      margin-bottom: 0;
+      color: $mainText;
+    }
+
+    .typing {
+      color: $primary;
+      font-size: 1.6rem;
+      margin-top: 0.5rem;
+      min-height: 2.4rem;
+    }
+  }
+
+  .whoami {
+    position: absolute;
+    font-family: $main-font;
+    font-size: 2rem;
+    right: 7%;
+    top: 15%;
+    color: $primary;
+    text-align: right;
+    line-height: 1.2;
+    letter-spacing: 0.05rem;
+  }
+}
+
+.highlight_section {
+  padding-block: 4rem 2rem;
+
+  .highlight_heading {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    color: $mainText;
+    margin-bottom: 1.5rem;
+  }
+
+  .highlight_card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 1.25rem;
+    border-radius: 0.8rem;
+    background: #fff;
+    border: 1px solid $exLightBorder;
+    min-height: 16rem;
+    box-shadow: 0 2px 12px rgba(0, 101, 164, 0.06);
+    transition: 0.25s ease;
+
+    &:hover {
+      box-shadow: 0 8px 24px rgba(0, 101, 164, 0.1);
+      transform: translateY(-2px);
+      border-color: rgba($primary, 0.25);
+    }
+
+    .card_header {
+      margin-bottom: 0.75rem;
+    }
+
+    .icon_box {
+      width: 44px;
+      height: 44px;
+      border-radius: 0.6rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba($primary, 0.1);
+      color: $primary;
+    }
+
+    .card_meta {
+      margin-top: auto;
+    }
+
+    .title_ch {
+      font-size: 1rem;
+      font-weight: 600;
+      color: $mainText;
+      margin-bottom: 0.25rem;
+    }
+
+    .title_en {
+      font-size: 0.95rem;
+      color: $primary;
+      margin-bottom: 0;
+      font-weight: 600;
+    }
+
+    .desc {
+      color: $body-text;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      margin-top: 0.75rem;
+      margin-bottom: 0;
+    }
+
+    .desc_en {
+      font-size: 0.88rem;
+      color: $altText;
+      margin-top: 0.5rem;
+    }
+  }
+}
+
+.whychoose_section {
+  padding-block: 4rem 2rem;
+
+  .wc_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .wc_card {
+    background: #fff;
+    border: 1px solid $exLightBorder;
+    border-radius: 0.9rem;
+    padding: 1rem;
+    text-align: left;
+    height: 100%;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 2px 10px rgba(0, 101, 164, 0.05);
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(0, 101, 164, 0.1);
+    }
+
+    &.active {
+      border-color: rgba($primary, 0.6);
+      background: linear-gradient(
+        180deg,
+        rgba($primary, 0.08) 0%,
+        rgba($primary, 0.02) 100%
+      );
+      box-shadow: 0 6px 18px rgba($primary, 0.15);
+    }
+
+    .wc_card_title {
+      display: block;
+      color: $mainText;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .wc_card_subtitle {
+      display: block;
+      color: $primary;
+      font-size: 0.85rem;
+      margin-top: 0.35rem;
+      line-height: 1.4;
+    }
+  }
+
+  .wc_detail {
+    height: 100%;
+    background: #fff;
+    border: 1px solid $exLightBorder;
+    border-radius: 0.9rem;
+    padding: 1.25rem 1.25rem 1rem;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .wc_detail_title {
+    margin: 0 0 0.25rem 0;
+    color: $mainText;
+    font-size: 1.2rem;
+    font-weight: 800;
+  }
+
+  .wc_detail_subtitle {
+    margin: 0 0 0.75rem 0;
+    color: $primary;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .wc_detail_list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.45rem 0;
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 3px;
+        background: $accent;
+        margin-top: 0.35rem;
+        flex: 0 0 10px;
+      }
+
+      .text {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+
+      .text_zh {
+        color: $mainText;
+        line-height: 1.65;
+      }
+
+      .text_en {
+        color: $body-text;
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .wc_grid {
+      grid-template-columns: 1fr;
+    }
+
+    .wc_detail {
+      margin-top: 0.5rem;
+    }
+  }
+}
+
+.milestone_section {
+  position: relative;
+  background: $background;
+  padding-block: 4rem;
+
+  // Container 內部的調整
+  .container {
+    position: relative;
+  }
+
+  // 計算總高度：每個卡片大約需要 100vh，加上 gap
+  // 設定為 4 張卡片，每張約 100vh，加上間距
+  .milestone_row {
+    min-height: calc(3 * 50vh + 4rem);
+    position: relative;
+    padding-inline: 1rem;
+  }
+
+  .milestone_aside {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding: 2rem 0;
+    z-index: 1;
+
+    .aside_marker {
+      width: 16px;
+      height: 16px;
+      background: $primary;
+      border-radius: 4px;
+      flex: 0 0 16px;
+    }
+  }
+
+  .milestone_content {
+    position: relative;
+    padding: 2rem 0;
+  }
+
+  .milestone_list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .milestone_card {
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid $exLightBorder;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem 1.25rem;
+    min-height: 50vh; // 每個卡片至少占滿視窗高度
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    .card_header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .title_ch {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: $mainText;
+    }
+
+    .title_en {
+      margin: 0.15rem 0 0;
+      font-size: 0.9rem;
+      color: $primary;
+      font-weight: 600;
+    }
+
+    .period {
+      color: $altText;
+      margin-top: 0.25rem;
+    }
+
+    .company_logo_wrap {
+      text-align: right;
+      min-height: 36px;
+      max-width: 180px;
+      flex: 0 0 auto;
+
+      .company_logo {
+        width: auto;
+        max-width: 100%;
+        height: 36px;
+        object-fit: contain;
+      }
+
+      .company_name {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.15rem;
+
+        .company_zh {
+          font-weight: 700;
+          color: $primary;
+          font-size: 0.95rem;
+        }
+
+        .company_en {
+          font-size: 0.8rem;
+          color: $altText;
+          letter-spacing: 0.04rem;
+        }
+      }
+    }
+
+    .card_list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.8rem;
+        padding: 0.4rem 0;
+
+        .dot {
+          width: 10px;
+          height: 10px;
+          border-radius: 3px;
+          background: $accent;
+          margin-top: 0.35rem;
+          flex: 0 0 10px;
+        }
+
+        .text {
+          display: flex;
+          flex-direction: column;
+          gap: 0.35rem;
+        }
+
+        .text_zh {
+          color: $mainText;
+          line-height: 1.65;
+        }
+
+        .text_en {
+          color: $body-text;
+          font-size: 0.9rem;
+          line-height: 1.6;
+        }
+      }
+    }
+  }
+  // 手機版關閉滾動效果與 sticky，改為一般區塊排列
+  @media (max-width: 767.98px) {
+    .milestone_row {
+      min-height: auto;
+    }
+
+    .milestone_aside {
+      position: static;
+      top: auto;
+      height: auto;
+      padding: 1rem 0;
+    }
+
+    .milestone_content {
+      padding: 1rem 0;
+    }
+
+    .milestone_list {
+      gap: 1rem;
+    }
+
+    .milestone_card {
+      min-height: auto;
+      padding: 1.25rem 1rem;
+      justify-content: flex-start;
+    }
+
+    .milestone_card .company_logo_wrap {
+      height: 24px;
+    }
+  }
+}
+
+.project_section {
+  padding-block: 4rem 4rem;
+  background: #f0f6fa;
+
+  .project_grid {
+    margin-top: 0.5rem;
+  }
+
+  .project_card {
+    background: $background;
+    border-radius: 1.2rem;
+    padding: 1rem 1rem 1.25rem;
+    color: #fff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 24px rgba(0, 101, 164, 0.2);
+    transition: 0.25s ease;
+    border: 1px solid rgba($primary, 0.3);
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 32px rgba(0, 101, 164, 0.3);
+    }
+
+    .thumb {
+      border-radius: 0.8rem;
+      overflow: hidden;
+      aspect-ratio: 16/9;
+      background: #f3f3f3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+    }
+
+    .card_body {
+      margin-top: 1rem;
+    }
+
+    .title {
+      color: #fff;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .chips {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .chip {
+      background: rgba($accent, 0.15);
+      color: $accent;
+      border: 1px solid rgba($accent, 0.4);
+      border-radius: 999px;
+      padding: 0.4rem 0.8rem;
+      font-size: 0.85rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+  }
+
+  .view_more {
+    color: $primary !important;
+    border-color: rgba($primary, 0.4) !important;
+
+    &:hover {
+      background: $primary !important;
+      color: #fff !important;
+      border-color: $primary !important;
+    }
+  }
+}
+
+// Pagination styling for project list
+.project_section {
+  .project_pagination {
+    margin-top: 1.5rem;
+
+    .pagination {
+      gap: 8px;
+    }
+
+    .page-item {
+      .page-link {
+        border: 1px solid #ffd9c8;
+        color: $linkRed;
+        background: rgba($linkRed, 0.06);
+        border-radius: 999px;
+        padding: 0.5rem 0.9rem;
+        min-width: 40px;
+        text-align: center;
+        transition: 0.25s ease;
+        box-shadow: 0 2px 8px rgba($linkRed, 0.12);
+
+        &:hover {
+          color: #fff;
+          background: linear-gradient(
+            135deg,
+            rgba($linkRed, 0.95) 0%,
+            rgba($linkRed, 0.75) 100%
+          );
+          border-color: rgba($linkRed, 0.85);
+          box-shadow: 0 8px 24px rgba($linkRed, 0.35),
+            inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+          transform: translateY(-1px);
+        }
+      }
+
+      &.active {
+        .page-link {
+          color: #fff;
+          background: linear-gradient(
+            135deg,
+            rgba($linkRed, 1) 0%,
+            rgba($linkRed, 0.8) 100%
+          );
+          border-color: rgba($linkRed, 0.9);
+          box-shadow: 0 10px 28px rgba($linkRed, 0.4),
+            0 0 0 6px rgba($linkRed, 0.15);
+        }
+      }
+
+      &.disabled {
+        .page-link {
+          color: $altText;
+          background: rgba($linkRed, 0.04);
+          border-color: #ffe8dc;
+          box-shadow: none;
+          opacity: 0.7;
+        }
+      }
+    }
+  }
+}
+
+.contact_section {
+  padding-block: 4rem 4rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 0%, rgba($linkRed, 0.06) 100%);
+  isolation: isolate; // ensure pseudo elements stack beneath content
+
+  // orange glow orbs for futuristic feel
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+    filter: blur(80px);
+    opacity: 0.9;
+    transform: scale(1);
+    transform-origin: center;
+    will-change: transform, opacity;
+  }
+
+  &::before {
+    width: 520px;
+    height: 520px;
+    left: -160px;
+    top: -140px;
+    background: radial-gradient(
+      circle at 30% 30%,
+      rgba($linkRed, 0.55) 0%,
+      rgba($linkRed, 0.22) 45%,
+      rgba($linkRed, 0.08) 70%,
+      rgba($linkRed, 0) 75%
+    );
+    animation: breathGlowA 8s ease-in-out infinite;
+  }
+
+  &::after {
+    width: 420px;
+    height: 420px;
+    right: -140px;
+    bottom: -120px;
+    background: radial-gradient(
+      circle at 70% 70%,
+      rgba($linkRed, 0.4) 0%,
+      rgba($linkRed, 0.18) 50%,
+      rgba($linkRed, 0.05) 70%,
+      rgba($linkRed, 0) 75%
+    );
+    animation: breathGlowB 10s ease-in-out infinite;
+  }
+
+  .contact_aside {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+
+    .aside_marker {
+      width: 16px;
+      height: 16px;
+      background: $linkRed;
+      border-radius: 4px;
+      flex: 0 0 16px;
+    }
+
+    .aside_title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: 0.25rem;
+      color: $mainText;
+    }
+  }
+
+  .contact_list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .contact_item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    .icon_box {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: #f2f0f0; // soft peach
+      color: $linkRed;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      border: 1px solid #ffd9c8;
+      flex: 0 0 46px;
+    }
+
+    .content {
+      .label {
+        color: $altText;
+        margin-bottom: 0.2rem;
+      }
+      .value {
+        color: $mainText;
+        font-size: 1.05rem;
+      }
+    }
+  }
+}
+
+// keep content above glow layers
+.contact_inner {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes breathGlowA {
+  0%,
+  100% {
+    transform: scale(0.95);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes breathGlowB {
+  0%,
+  100% {
+    transform: scale(1.05);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(0.92);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact_section::before,
+  .contact_section::after {
+    animation: none;
+  }
+}
